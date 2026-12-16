@@ -3,6 +3,7 @@
 Homebrew formulae and casks for [@masnun-siam](https://github.com/masnun-siam)'s tools.
 
 ```bash
+brew install masnun-siam/tap/amail
 brew install masnun-siam/tap/cc-profiles
 brew install masnun-siam/tap/meqat
 ```
@@ -11,6 +12,7 @@ brew install masnun-siam/tap/meqat
 
 | Formula | Description |
 |---|---|
+| [`amail`](https://github.com/masnun-siam/amail) | Apple Mail from the terminal: a JXA CLI, no daemon (private repo; needs `gh auth setup-git`) |
 | [`cc-profiles`](https://github.com/masnun-siam/cc-profiles) | Run multiple Claude Code accounts in parallel from one shared setup |
 
 ## Casks
